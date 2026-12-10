@@ -1,0 +1,8 @@
+# se2q-daeed7
+luac.out
+tmp/
+*.luac
+vendor/
+Thumbs.db
+*.out
+# gpfm-d3c3
