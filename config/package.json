@@ -1,0 +1,15 @@
+{
+  "build": "se2q-daeed7",
+  "stack": [
+    "go",
+    "lua",
+    "bash"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 672,
+  "rev": "7g82-4563"
+}
